@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>FourColorReducer</RootNamespace>
+    <AssemblyName>FourColorReducer</AssemblyName>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="unavoidable.conf" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="rules" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="present7" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="present8" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="present9" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="present10" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="present11" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

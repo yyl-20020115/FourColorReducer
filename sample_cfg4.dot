@@ -1,0 +1,50 @@
+graph cfg_2_126 {
+  label="2.126  (n=12, r=8, extendable=81)"
+  labelloc="t";
+  node [shape=circle, width=0.42, height=0.42, fixedsize=true, fontsize=9];
+  edge [color="#718096", penwidth=1.1];
+
+  1 [label="1", style=filled, fillcolor="#9dc9f2", color="#205a92", penwidth=2.0, tooltip="vertex 1, degree 4, coord 895849"];
+  2 [label="2", style=filled, fillcolor="#9dc9f2", color="#205a92", penwidth=2.0, tooltip="vertex 2, degree 3, coord 535551"];
+  3 [label="3", style=filled, fillcolor="#9dc9f2", color="#205a92", penwidth=2.0, tooltip="vertex 3, degree 4, coord 154474"];
+  4 [label="4", style=filled, fillcolor="#9dc9f2", color="#205a92", penwidth=2.0, tooltip="vertex 4, degree 3, coord 512"];
+  5 [label="5", style=filled, fillcolor="#9dc9f2", color="#205a92", penwidth=2.0, tooltip="vertex 5, degree 4, coord 152726"];
+  6 [label="6", style=filled, fillcolor="#9dc9f2", color="#205a92", penwidth=2.0, tooltip="vertex 6, degree 3, coord 512000"];
+  7 [label="7", style=filled, fillcolor="#9dc9f2", color="#205a92", penwidth=2.0, tooltip="vertex 7, degree 4, coord 894101"];
+  8 [label="8", style=filled, fillcolor="#9dc9f2", color="#205a92", penwidth=2.0, tooltip="vertex 8, degree 3, coord 1048062"];
+  9 [label="9", style=filled, fillcolor="#f7e5a5", color="#9a7d21", penwidth=1.2, tooltip="vertex 9, degree 6, coord 324078"];
+  10 [label="10", style=filled, fillcolor="#f7e5a5", color="#9a7d21", penwidth=1.2, tooltip="vertex 10, degree 5, coord 507098"];
+  11 [label="11", style=filled, fillcolor="#f7e5a5", color="#9a7d21", penwidth=1.2, tooltip="vertex 11, degree 6, coord 673262"];
+  12 [label="12", style=filled, fillcolor="#f7e5a5", color="#9a7d21", penwidth=1.2, tooltip="vertex 12, degree 5, coord 502516"];
+
+  1 -- 2 [color="#205a92", penwidth=3.0];
+  1 -- 9;
+  1 -- 12;
+  1 -- 8 [color="#205a92", penwidth=3.0];
+  2 -- 3 [color="#205a92", penwidth=3.0];
+  2 -- 9;
+  3 -- 4 [color="#205a92", penwidth=3.0];
+  3 -- 10;
+  3 -- 9;
+  4 -- 5 [color="#205a92", penwidth=3.0];
+  4 -- 10;
+  5 -- 6 [color="#205a92", penwidth=3.0];
+  5 -- 11;
+  5 -- 10;
+  6 -- 7 [color="#205a92", penwidth=3.0];
+  6 -- 11;
+  7 -- 8 [color="#205a92", penwidth=3.0];
+  7 -- 12;
+  7 -- 11;
+  8 -- 12;
+  9 -- 10;
+  9 -- 11;
+  9 -- 12;
+  10 -- 11;
+  11 -- 12;
+
+  1 -- 9 [style=dashed, color="#d33b3b", penwidth=2.2, constraint=false];
+  3 -- 9 [style=dashed, color="#d33b3b", penwidth=2.2, constraint=false];
+  5 -- 11 [style=dashed, color="#d33b3b", penwidth=2.2, constraint=false];
+  7 -- 11 [style=dashed, color="#d33b3b", penwidth=2.2, constraint=false];
+}
